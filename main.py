@@ -1,4 +1,5 @@
 import asyncio
+import os
 
 from aiogram import Bot, Dispatcher, Router , F
 from aiogram.filters import CommandStart
@@ -8,10 +9,12 @@ from text import DACHA, SPIDER_MAN, PATRICK_JANE
 
 
 
-TOKEN = "BOT_TOKEN"
+TOKEN = os.getenv("BOT_TOKEN")
 
 bot = Bot(token=TOKEN)
+
 dp = Dispatcher()
+
 router = Router()
 
 
